@@ -1,20 +1,23 @@
 {
- "name": "python_a2a_f01",
- "package": "python-a2a-f01",
- "version": "1.0.0",
- "title": "مكتبة python_a2a_f01 للغة APL",
- "description": "مكتبة python_a2a للغة APL. كلمات عربية للغة APL تلف حزمة python_a2a.",
- "entry": "python_a2a_f01_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "python-a2a-f01"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "python_a2a_f01"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-python_a2a_f01"
+  "name": "python_a2a_f01",
+  "package": "python-a2a-f01",
+  "version": "1.0.0",
+  "title": "مكتبة python_a2a_f01 للغة APL",
+  "description": "مكتبة python_a2a للغة APL. كلمات عربية للغة APL تلف حزمة python_a2a. flask (~101 KB), httpx (~71 KB), fastapi (~163 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "python_a2a_f01_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-a2a-f01",
+    "flask",
+    "httpx",
+    "fastapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_a2a_f01"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_a2a_f01"
 }
