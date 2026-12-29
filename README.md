@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة python_a2a_f01 للغة APL
 
 مكتبة python_a2a للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `python_a2a`.
